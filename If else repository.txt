@@ -1,0 +1,288 @@
+// Largest among two numbers
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      int a,b;
+      Scanner get = new Scanner(System.in);
+      a = get.nextInt();
+      b = get.nextInt();
+      System.out.println((a>b)?a:b);
+  }
+}
+
+// Odd or even
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      int num;
+      Scanner get = new Scanner(System.in);
+      num = get.nextInt();
+      if (num%2==0) System.out.println("EVEN");
+      else System.out.println("ODD");
+  }
+}
+
+//Positive or negative
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      int num;
+      Scanner get = new Scanner(System.in);
+      num = get.nextInt();
+      if (num<0) System.out.println("NEGATIVE");
+      else if (num>0) System.out.println("POSITIVE");
+      else System.out.println("ZERO");
+  }
+}
+
+// Divisible by 3 or 5 or both
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      int num;
+      Scanner get = new Scanner(System.in);
+      num = get.nextInt();
+      if ((num%3==0 || num%5==0) || (num%3==0 && num%5==0))
+      System.out.println("YES");
+      else System.out.println("NO");
+  }
+}
+
+// Absolute value
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      int num;
+      Scanner get = new Scanner(System.in);
+      num = get.nextInt();
+      if(num<0) System.out.println(-(num));
+      else System.out.println(num);
+  }
+}
+
+// Largest among 3 numbers
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      int a,b,c;
+      Scanner get = new Scanner(System.in);
+      a = get.nextInt(); b = get.nextInt(); c = get.nextInt();
+      System.out.println((a>b && a>c)?a:(b>c)?b:c);
+  }
+}
+
+// Largest among 4 numbers
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      int a,b,c,d;
+      Scanner get = new Scanner(System.in);
+      a = get.nextInt();
+      b = get.nextInt();
+      c = get.nextInt();
+      d = get.nextInt();
+      System.out.println((a>b && a>c && a>d)?a:(b>c&&b>d)?b:(c>d)?c:d);
+  }
+}
+
+// Second smallest among 3 numbers
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      int a,b,c,lar,small,mid;
+      Scanner get = new Scanner(System.in);
+      a = get.nextInt();
+      b = get.nextInt();
+      c = get.nextInt();
+      lar = (a>b && a>c)?a:(b>c)?b:c;
+      small = (a<b && a<c)?a:(b<c)?b:c;
+      mid = (a+b+c) - (lar+small);
+      System.out.println(mid);
+  }
+}
+
+// Triangle
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      int a,b,c,ang;
+      Scanner get = new Scanner(System.in);
+      a = get.nextInt(); 
+      b = get.nextInt();
+      c = get.nextInt();
+      if (a>0 && b>0 && c>0) {
+      ang = a+b+c;
+      if (ang==180) {
+        
+        if (ang==180) {
+        System.out.println("VALID");
+        if ((a==b) && (b==c)) System.out.println("EQUILATERAL");
+        else if((a==b || b==c) || a==c) System.out.println("ISOSCELES");
+        else System.out.println("SCALENE");
+        }
+      }
+      }
+      else {
+        System.out.println("NOT VALID");
+        System.out.println();
+      }
+  }
+}
+
+// Leap year or not
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      int year;
+      Scanner get = new Scanner(System.in);
+      year = get.nextInt();
+      if (year%4==0) System.out.println("YES");
+      else System.out.println("NO");
+  }
+}
+
+// Reverse is equal to the given number or not
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      int num;
+      Scanner get = new Scanner(System.in);
+      num = get.nextInt();
+      int rev = (num%10)*100 + ((num/10)%10)*10 + (num/100);
+      if (num==rev) System.out.println("YES");
+      else System.out.println("NO");
+  }
+}
+
+// Days using switch case
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      int day;
+      Scanner get = new Scanner(System.in);
+      day = get.nextInt();
+      switch(day) {
+        case 0: System.out.println("Sunday");
+        break;
+        case 1: System.out.println("Monday");
+        break;
+        case 2: System.out.println("Tuesday");
+        break;
+        case 3: System.out.println("Wednesday");
+        break;
+        case 4: System.out.println("Thursday");
+        break;
+        case 5: System.out.println("Friday");
+        break;
+        default: System.out.println("Saturday");
+        break;
+      }
+  }
+}
+
+// Grade
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      int m1,m2,m3,m4,m5;
+      Scanner get = new Scanner(System.in);
+      m1 = get.nextInt();
+      m2 = get.nextInt();
+      m3 = get.nextInt();
+      m4 = get.nextInt();
+      m5 = get.nextInt();
+      double avg = (m1+m2+m3+m4+m5)/5.0;
+      if (avg>=90) System.out.println("A");
+      else if (avg>=80 && avg<90) System.out.println("B");
+      else if (avg>=70 && avg<80) System.out.println("C");
+      else if (avg>=50 && avg<70) System.out.println("D");
+      else System.out.println("F");
+  }
+}
+
+// Electricity bill
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+   Scanner get = new Scanner(System.in);
+   double a = get.nextDouble();
+   double tot = 0.0;
+   if (a<=50) {
+     tot = a*1;
+   }
+   else if(a<=150) tot = 50 + (a-50)*2;
+   else if(a<=250) tot = 50+200.0+(a-150)*3;
+   else if(a>250) tot = 50+200+300+(a-250)*4;
+   if(tot>150) tot = tot+tot*0.20;
+   System.out.println((int) tot);
+  }
+}
+
+// Hello World
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+   Scanner get = new Scanner(System.in);
+   double a = get.nextDouble();
+   double tot = 0.0;
+   if (a<=50) {
+     tot = a*1;
+   }
+   else if(a<=150) tot = 50 + (a-50)*2;
+   else if(a<=250) tot = 50+200.0+(a-150)*3;
+   else if(a>250) tot = 50+200+300+(a-250)*4;
+   if(tot>150) tot = tot+tot*0.20;
+   System.out.println((int) tot);
+  }
+}
+
+// Hello World
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+   Scanner get = new Scanner(System.in);
+   double a = get.nextDouble();
+   double tot = 0.0;
+   if (a<=50) {
+     tot = a*1;
+   }
+   else if(a<=150) tot = 50 + (a-50)*2;
+   else if(a<=250) tot = 50+200.0+(a-150)*3;
+   else if(a>250) tot = 50+200+300+(a-250)*4;
+   if(tot>150) tot = tot+tot*0.20;
+   System.out.println((int) tot);
+  }
+}
+
+// Even or odd using switch
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      int num;
+      Scanner get = new Scanner(System.in);
+      num = get.nextInt();
+      int rem = num%2;
+      switch(rem) {
+        case 0: System.out.println("EVEN");
+        break;
+        default : System.out.println("ODD");
+      }
+  }
+}
